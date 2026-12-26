@@ -1,0 +1,13 @@
+{
+  "appId": "my.edu.sains3d.flashcard",
+  "appName": "Sains3D Kuiz",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  }
+}
