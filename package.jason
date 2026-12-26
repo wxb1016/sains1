@@ -1,0 +1,19 @@
+{
+  "name": "sains3d-flashcard-kuiz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplikasi kuiz flashcard sains sekolah rendah 3D dwi-bahasa (800 kad bergambar) dengan UDL & audio untuk Capacitor 6 Android APK.",
+  "scripts": {
+    "cap:add": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android",
+    "build:apk": "cd android && ./gradlew assembleDebug --stacktrace"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/android": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}
